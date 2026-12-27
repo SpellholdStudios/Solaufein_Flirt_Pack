@@ -197,7 +197,7 @@ END
  *  Sola Initiated Flirts - For ToB  *
  * --------------------------------- */
 
-IF WEIGHT #-2 ~Global("RPGSolaFlirtsStartTOB","GLOBAL",1)
+IF WEIGHT #-2 ~Global("RPGSolaStartFlirtTOB","GLOBAL",1)
 /*
 Global("RPGDisableFlirts","GLOBAL",0)
 See(Player1)
@@ -426,7 +426,7 @@ END
  *  PC Initiated Flirts - For SoA  *
  * ------------------------------- */
 
-IF WEIGHT #-3 ~!Global("RPGSolaStartFlirtSOA","GLOBAL",1)
+IF WEIGHT #99 ~!Global("RPGSolaStartFlirtSOA","GLOBAL",1)
 !Global("RPGSolaStartFlirtTOB","GLOBAL",1)
 !Global("RPGSolaNookie","GLOBAL",1)
 Global("RPGDisableFlirts","GLOBAL",0)
@@ -782,7 +782,7 @@ END
  *  PC Initiated Flirts - for ToB  *
  * ------------------------------- */
 
-IF WEIGHT #-4 ~!Global("RPGSolaStartFlirtSOA","GLOBAL",1)
+IF WEIGHT #98 ~!Global("RPGSolaStartFlirtSOA","GLOBAL",1)
 !Global("RPGSolaStartFlirtTOB","GLOBAL",1)
 !Global("RPGSolaNookie","GLOBAL",1)
 Global("RPGDisableFlirts","GLOBAL",0)
@@ -1106,7 +1106,7 @@ END
  *  PC Post Nookie Flirts  *
  * ----------------------- */
 
-IF WEIGHT #-5 ~!Global("RPGSolaStartFlirtSOA","GLOBAL",1)
+IF WEIGHT #97 ~!Global("RPGSolaStartFlirtSOA","GLOBAL",1)
 !Global("RPGSolaStartFlirtTOB","GLOBAL",1)
 !Global("RPGSolaNookie","GLOBAL",1)
 Global("RPGDisableFlirts","GLOBAL",0)
